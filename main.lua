@@ -151,7 +151,7 @@ do
     CreateScriptButton(ADMTab, "House Cloner",                          "House script",                           "home",      "https://github.com/RevengeHubonTop/houseC/blob/main/lua",          "ADM")
     CreateScriptButton(ADMTab, "Minigames Autofarm",                "Auto complete minigames",                "gamepad-2", "https://raw.githubusercontent.com/RevengeHubonTop/Autofarm/refs/heads/main/Main",      "ADM")
     CreateScriptButton(ADMTab, "House ClonerV2",                    "Clone house builds V2",                  "home",      "https://raw.githubusercontent.com/RevengeHubonTop/HouseClonerV2/refs/heads/main/lua",  "ADM")
-    CreateScriptButton(ADMTab, "Instant Hatch | Instant Mega Neon", "Instant egg hatch and mega neon making", "zap",       "https://raw.githubusercontent.com/RevengeHubonTop/InstantHatch/refs/heads/main/lua",     "ADM")
+    CreateScriptButton(ADMTab, "Instant Hatch | Instant Mega Neon", "Instant egg hatch and mega neon making", "zap",       "https://cdn.sourceb.in/bins/Gtnuo58Taw/0",     "ADM")
     CreateScriptButton(ADMTab, "ProdigyX",                          "ProdigyX AdoptMe features",              "star",      "https://raw.githubusercontent.com/RevengeHubonTop/ProdigyScript/refs/heads/main/lua",         "ADM")
     CreateScriptButton(ADMTab, "AdoptMe GlocZHub",                 "Complete AdoptMe hub",                   "package",   "https://raw.githubusercontent.com/Xanzxd/admhub/refs/heads/main/lua",      "ADM")
 
