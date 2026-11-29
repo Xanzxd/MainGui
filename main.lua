@@ -147,21 +147,18 @@ do
 
     ADMTab:Section({ Title = "Adopt Me Scripts", TextSize = 18 })
 
-    CreateScriptButton(ADMTab, "AdoptMe TbGui",                 "House Cloner,                   "package",   "https://api.luarmor.net/files/v3/loaders/051b9ab9e55bc6acf1ead9319bd606ec.lua",      "ADM")
-    CreateScriptButton(ADMTab, "House Cloner",                          "House script",                           "home",      "https://github.com/RevengeHubonTop/houseC/blob/main/lua",          "ADM")
-    CreateScriptButton(ADMTab, "Minigames Autofarm",                "Auto complete minigames",                "gamepad-2", "https://raw.githubusercontent.com/RevengeHubonTop/Autofarm/refs/heads/main/Main",      "ADM")
-    CreateScriptButton(ADMTab, "House ClonerV2",                    "Clone house builds V2",                  "home",      "https://raw.githubusercontent.com/RevengeHubonTop/HouseClonerV2/refs/heads/main/lua",  "ADM")
-    CreateScriptButton(ADMTab, "Instant Hatch | Instant Mega Neon", "Instant egg hatch and mega neon making", "zap",       "https://cdn.sourceb.in/bins/Gtnuo58Taw/0",     "ADM")
-    CreateScriptButton(ADMTab, "ProdigyX",                          "ProdigyX AdoptMe features",              "star",      "https://raw.githubusercontent.com/RevengeHubonTop/ProdigyScript/refs/heads/main/lua",         "ADM")
+    CreateScriptButton(ADMTab, "TbGui House Cloner",                          "House script",                           "home",      "https://api.luarmor.net/files/v3/loaders/051b9ab9e55bc6acf1ead9319bd606ec.lua",          "ADM")
+    CreateScriptButton(ADMTab, "TbGui Autofarm",                "Autofarm Egg",                "gamepad-2", "https://api.luarmor.net/files/v4/loaders/4a873606f2053bf3067ad6da43b5baee.lua",      "ADM")
+    CreateScriptButton(ADMTab, "Spawner Pets",                    "Automake Neon/Mega",                  "home",      "https://cdn.sourceb.in/bins/Gtnuo58Taw/0",  "ADM")
     CreateScriptButton(ADMTab, "AdoptMe GlocZHub",                 "Complete AdoptMe hub",                   "package",   "https://raw.githubusercontent.com/Xanzxd/admhub/refs/heads/main/lua",      "ADM")
 
-    ADMTab:Button({
+ADMTab:Button({
         Title = "Pet Spawner (Tradeable)",
         Desc  = "Spawn tradeable pets • ⚠️ Use Caution",
         Icon  = "sparkles",
         Callback = function()
             scriptsLoadedCount = scriptsLoadedCount + 1
-            loadstring(game:HttpGet("https://raw.githubusercontent.com/Xanzxd/PetSpawner/refs/heads/main/lua"))()
+            loadstring(game:HttpGet("https://cdn.sourceb.in/bins/Gtnuo58Taw/0"))()
         end
     })
     ADMTab:Space()
@@ -188,9 +185,9 @@ do
     MM2Tab:Section({ Title = "Murder Mystery 2 Scripts", TextSize = 18 })
 
     CreateScriptButton(MM2Tab, "Revenge Hub",                 "MM2 hub with ESP, Auto, etc",               "radio",      "https://cdn.sourceb.in/bins/9xuywATe7Q/0",    "MM2")
-    CreateScriptButton(MM2Tab, "Axon Hub",                 "MM2 hub with ESP, Auto, etc",               "radio",      "https://cdn.sourceb.in/bins/LnObiNTeLs/0",    "MM2")
-    CreateScriptButton(MM2Tab, "Foxname Hub",                 "MM2 hub with ESP, Auto, etc",               "radio",      "https://cdn.sourceb.in/bins/IMVoZR9Xjz/0",    "MM2")
-    
+CreateScriptButton(MM2Tab, "Axon Hub",                 "MM2 hub with ESP, Auto, etc",               "radio",      "https://cdn.sourceb.in/bins/LnObiNTeLs/0",    "MM2")
+CreateScriptButton(MM2Tab, "FOXNAME",                 "MM2 hub with ESP, Auto, etc",               "radio",      "https://cdn.sourceb.in/bins/IMVoZR9Xjz/0",    "MM2")
+
     -- =============================================
     -- MM2 WEAPON TOOLS
     -- =============================================
@@ -367,15 +364,15 @@ end
 -------------------------------------------------------
 do
     local DrillTab = ScriptsSection:Tab({
-        Title     = "🥍 BLADE BALL",
+        Title     = "🔪 BLADE BALL",
         Icon      = "gamepad-2",
         IconColor = Color3.fromHex("#F97316"),
         IconShape = "Square",
     })
 
-    DrillTab:Section({ Title = "Blade Ball", TextSize = 18 })
+    DrillTab:Section({ Title = "AutoParry", TextSize = 18 })
 
-    CreateScriptButton(DrillTab, "Blade Ball", "Blade Ball script", "tool", "https://cdn.sourceb.in/bins/j8AjbSO6EY/0", "Blade Ball")
+    CreateScriptButton(DrillTab, "Blade Ball", "Anime Adventure script", "tool", "https://cdn.sourceb.in/bins/j8AjbSO6EY/0", "Blade Ball")
 end
 
 -------------------------------------------------------
@@ -393,6 +390,7 @@ do
 
     CreateScriptButton(DrillTab, "Anime Adventure", "Anime Adventure script", "tool", "https://cdn.sourceb.in/bins/ugU1S0AxVV/0", "Anime Adventure")
 end
+
 -------------------------------------------------------
 -- TAP SIMULATOR REBORN
 -------------------------------------------------------
